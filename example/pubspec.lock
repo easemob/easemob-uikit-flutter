@@ -352,37 +352,33 @@ packages:
     source: hosted
     version: "4.1.2"
   im_flutter_sdk:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: im_flutter_sdk
-      sha256: b16d91ab78a2dbade869e9285ca0bf658f8bf65d082bfd0a6df1ae7c1746a6b2
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.1.0"
+      path: "../../im_flutter_sdk/.worktree/5.2.0/im_flutter_sdk"
+      relative: true
+    source: path
+    version: "5.2.0"
   im_flutter_sdk_android:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: im_flutter_sdk_android
-      sha256: fc0be010d24d483b64146f67b57e1cbe4ac4ec13cea2aa5e34f663df8d9f897e
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.1.0"
+      path: "../../im_flutter_sdk/.worktree/5.2.0/im_flutter_sdk_android"
+      relative: true
+    source: path
+    version: "5.2.0"
   im_flutter_sdk_interface:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: im_flutter_sdk_interface
-      sha256: cf3c8b0d0e731821369d605949bdf8169abda544deb852a16f7a393751518fa2
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.1.0"
+      path: "../../im_flutter_sdk/.worktree/5.2.0/im_flutter_sdk_interface"
+      relative: true
+    source: path
+    version: "5.2.0"
   im_flutter_sdk_ios:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: im_flutter_sdk_ios
-      sha256: da007015dc99b52a53b6363301de68a41b5b252641591fd8d0e4f0118451d132
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.1.0"
+      path: "../../im_flutter_sdk/.worktree/5.2.0/im_flutter_sdk_ios"
+      relative: true
+    source: path
+    version: "5.2.0"
   image_picker:
     dependency: transitive
     description:
